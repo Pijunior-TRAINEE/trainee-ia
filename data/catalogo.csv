@@ -1,0 +1,41 @@
+produto_id,fornecedor_id,nome,descricao
+P01,F01,Cimento CP II-E-32 saco 50 kg,"Cimento Portland composto para concreto, argamassa e uso geral em obra"
+P02,F01,Cimento CP V-ARI saco 40 kg,"Cimento de alta resistência inicial, indicado quando é preciso desformar rápido"
+P03,F01,Argamassa colante AC-I 20 kg,Massa para assentar cerâmica em áreas internas e secas
+P04,F02,Argamassa colante AC-III 20 kg,Massa flexível para assentar porcelanato e revestir fachadas e piscinas
+P05,F02,Rejunte flexível cinza 1 kg,Preenche as juntas entre as placas de piso e parede
+P06,F02,Porcelanato acetinado 60x60 cm,Revestimento de piso com pouco brilho para sala e cozinha
+P07,F02,Piso cerâmico antiderrapante 45x45 cm,Placa áspera que evita escorregões em área molhada
+P08,F03,Tubo PVC soldável 25 mm barra 6 m,Cano marrom para água fria em instalação predial
+P09,F03,Tubo PVC esgoto 100 mm barra 6 m,Cano branco para saída de vaso sanitário e rede de esgoto
+P10,F03,Joelho 90 graus PVC soldável 25 mm,Conexão que muda a direção do encanamento de água fria
+P11,F03,Registro de gaveta 3/4 pol,Válvula que fecha a água de um cômodo inteiro para manutenção
+P12,F03,Caixa d'água polietileno 500 L,Reservatório com tampa para armazenar água potável
+P13,F04,"Cabo flexível 2,5 mm2 750 V rolo 100 m",Fio de cobre para circuito de tomadas
+P14,F04,Cabo flexível 6 mm2 750 V rolo 100 m,Fio de cobre grosso para chuveiro elétrico
+P15,F04,Disjuntor DIN monopolar 20 A curva C,Desliga o circuito quando há sobrecarga ou curto
+P16,F04,Dispositivo DR 40 A 30 mA,Protege pessoas contra choque elétrico por fuga de corrente
+P17,F04,Luminária LED de embutir 18 W,Painel branco frio para iluminar ambientes internos
+P18,F05,Tinta acrílica fosca branca 18 L,"Pintura de parede interna e externa, com baixo odor"
+P19,F05,"Esmalte sintético preto brilhante 3,6 L","Pintura de portões, grades e superfícies de ferro"
+P20,F05,Massa corrida PVA 25 kg,Nivela e alisa parede interna antes da pintura
+P21,F05,"Fundo anticorrosivo zarcão 3,6 L",Evita ferrugem em metal antes do acabamento
+P22,F05,Manta líquida impermeabilizante 18 kg,Forma uma película que impede infiltração em lajes e telhados
+P23,F06,"Telha fibrocimento ondulada 2,44 x 1,10 m",Cobertura leve e econômica para galpão e garagem
+P24,F06,Telha cerâmica portuguesa,Cobertura tradicional de barro para casa
+P25,F06,Calha de alumínio 3 m,Recolhe a água da chuva na beirada do telhado
+P26,F06,Manta asfáltica aluminizada 10 m2,Rolo aplicado com maçarico para vedar lajes expostas ao sol
+P27,F07,Vergalhão CA-50 10 mm barra 12 m,"Barra de aço para armar vigas, pilares e lajes"
+P28,F07,Vergalhão CA-60 5 mm barra 12 m,Aço fino para estribos e telas
+P29,F07,Arame recozido BWG 18 rolo 1 kg,Amarra as ferragens da armação
+P30,F08,Bloco de concreto estrutural 14x19x39 cm,Peça para levantar paredes que sustentam a construção
+P31,F08,Tijolo cerâmico 8 furos 9x19x19 cm,Peça leve para parede de vedação e divisória
+P32,F08,Areia média lavada m3,"Agregado miúdo para concreto e reboco, entregue a granel"
+P33,F08,Brita 1 m3,"Pedra triturada para concreto, entregue a granel"
+P34,F09,Betoneira 400 L monofásica,Máquina que mistura concreto e argamassa no canteiro
+P35,F09,Furadeira de impacto 1/2 pol 750 W,"Faz buracos em concreto, madeira e metal"
+P36,F09,Serra mármore 1400 W,"Corta piso, porcelanato e pedra"
+P37,F09,"Andaime tubular 1,0 x 1,5 m",Estrutura desmontável para trabalhar em altura
+P38,F10,Capacete de segurança classe B aba frontal,Protege a cabeça contra queda de objetos e contato elétrico
+P39,F10,Luva nitrílica tamanho G,Protege as mãos contra produtos químicos e óleo
+P40,F10,Cinto paraquedista com talabarte duplo,Prende o trabalhador para evitar queda de altura

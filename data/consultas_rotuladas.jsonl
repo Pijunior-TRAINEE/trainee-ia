@@ -1,0 +1,28 @@
+{"id": "c01", "tipo": "exata", "consulta": "CP V-ARI", "relevantes": ["P02"]}
+{"id": "c02", "tipo": "exata", "consulta": "argamassa AC-III", "relevantes": ["P04"]}
+{"id": "c03", "tipo": "exata", "consulta": "vergalhão CA-60 5 mm", "relevantes": ["P28"]}
+{"id": "c04", "tipo": "exata", "consulta": "arame BWG 18", "relevantes": ["P29"]}
+{"id": "c05", "tipo": "exata", "consulta": "disjuntor curva C 20 A", "relevantes": ["P15"]}
+{"id": "c06", "tipo": "exata", "consulta": "cabo 6 mm2", "relevantes": ["P14"]}
+{"id": "c07", "tipo": "exata", "consulta": "DR 30 mA", "relevantes": ["P16"]}
+{"id": "c08", "tipo": "exata", "consulta": "bloco 14x19x39", "relevantes": ["P30"]}
+{"id": "c09", "tipo": "parafrase", "consulta": "não quero tomar choque no chuveiro", "relevantes": ["P16"]}
+{"id": "c10", "tipo": "parafrase", "consulta": "algo para o piso do banheiro não ficar escorregadio", "relevantes": ["P07"]}
+{"id": "c11", "tipo": "parafrase", "consulta": "a torneira da pia quebrou e preciso parar o fluxo só nesse cômodo", "relevantes": ["P11"]}
+{"id": "c12", "tipo": "parafrase", "consulta": "está pingando dentro de casa quando chove", "relevantes": ["P22", "P26"]}
+{"id": "c13", "tipo": "parafrase", "consulta": "deixar tudo lisinho para depois pintar", "relevantes": ["P20"]}
+{"id": "c14", "tipo": "parafrase", "consulta": "máquina para bater massa na obra", "relevantes": ["P34"]}
+{"id": "c15", "tipo": "parafrase", "consulta": "equipe vai trabalhar pendurada no prédio", "relevantes": ["P40", "P37"]}
+{"id": "c16", "tipo": "parafrase", "consulta": "portão enferrujado, o que passo antes da tinta?", "relevantes": ["P21"]}
+{"id": "c17", "tipo": "parafrase", "consulta": "lâmpada para o teto do escritório", "relevantes": ["P17"]}
+{"id": "c18", "tipo": "parafrase", "consulta": "onde guardar água se faltar na rua", "relevantes": ["P12"]}
+{"id": "c19", "tipo": "parafrase", "consulta": "preciso perfurar o muro para pendurar uma prateleira", "relevantes": ["P35"]}
+{"id": "c20", "tipo": "parafrase", "consulta": "vou mexer com ácido, como não queimar os dedos?", "relevantes": ["P39"]}
+{"id": "c21", "tipo": "multipla", "consulta": "material para fazer concreto", "relevantes": ["P01", "P02", "P32", "P33"]}
+{"id": "c22", "tipo": "multipla", "consulta": "o que uso para assentar e acabar porcelanato", "relevantes": ["P04", "P05"]}
+{"id": "c23", "tipo": "multipla", "consulta": "quero cobrir uma garagem gastando pouco", "relevantes": ["P23"]}
+{"id": "c24", "tipo": "multipla", "consulta": "fios para a parte elétrica da casa", "relevantes": ["P13", "P14"]}
+{"id": "c25", "tipo": "fora_do_catalogo", "consulta": "vocês têm pneu de caminhão?", "relevantes": []}
+{"id": "c26", "tipo": "fora_do_catalogo", "consulta": "ração para cachorro de 15 kg", "relevantes": []}
+{"id": "c27", "tipo": "fora_do_catalogo", "consulta": "quero contratar um advogado trabalhista", "relevantes": []}
+{"id": "c28", "tipo": "fora_do_catalogo", "consulta": "notebook para programar", "relevantes": []}

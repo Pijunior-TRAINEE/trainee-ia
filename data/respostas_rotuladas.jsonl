@@ -1,0 +1,20 @@
+{"id": "r01", "referencia": "O pedido foi enviado para três lojas.", "gerada": "Mandei seu pedido para 3 lojas.", "rotulo_humano": "correta", "categoria": "parafrase"}
+{"id": "r02", "referencia": "O pedido foi enviado para três lojas.", "gerada": "O pedido não foi enviado para as três lojas.", "rotulo_humano": "incorreta", "categoria": "negacao"}
+{"id": "r03", "referencia": "Não encontrei fornecedores para esse item.", "gerada": "Nenhuma loja do catálogo tem esse item no momento.", "rotulo_humano": "correta", "categoria": "parafrase"}
+{"id": "r04", "referencia": "Não encontrei fornecedores para esse item.", "gerada": "Encontrei fornecedores para esse item.", "rotulo_humano": "incorreta", "categoria": "negacao"}
+{"id": "r05", "referencia": "O serviço é gratuito para quem compra e para quem vende.", "gerada": "Você não paga nada, seja comprando ou vendendo.", "rotulo_humano": "correta", "categoria": "parafrase"}
+{"id": "r06", "referencia": "O serviço é gratuito para quem compra e para quem vende.", "gerada": "O serviço é gratuito para quem compra, mas quem vende paga uma taxa.", "rotulo_humano": "incorreta", "categoria": "fato_trocado"}
+{"id": "r07", "referencia": "A loja tem o cimento, mas só entrega na semana que vem.", "gerada": "A loja tem o cimento.", "rotulo_humano": "incorreta", "categoria": "omissao"}
+{"id": "r08", "referencia": "A loja tem o cimento, mas só entrega na semana que vem.", "gerada": "O cimento está disponível, porém a entrega fica para a próxima semana.", "rotulo_humano": "correta", "categoria": "parafrase"}
+{"id": "r09", "referencia": "O pagamento é combinado direto com a loja.", "gerada": "A negociação e o pagamento acontecem entre você e o fornecedor.", "rotulo_humano": "correta", "categoria": "parafrase"}
+{"id": "r10", "referencia": "O pagamento é combinado direto com a loja.", "gerada": "O pagamento é feito aqui pelo aplicativo.", "rotulo_humano": "incorreta", "categoria": "fato_trocado"}
+{"id": "r11", "referencia": "Posso confirmar a compra de 20 sacos de cimento?", "gerada": "Posso confirmar a compra de 200 sacos de cimento?", "rotulo_humano": "incorreta", "categoria": "numero"}
+{"id": "r12", "referencia": "Posso confirmar a compra de 20 sacos de cimento?", "gerada": "São vinte sacos de cimento, certo? Posso confirmar?", "rotulo_humano": "correta", "categoria": "parafrase"}
+{"id": "r13", "referencia": "Vou chamar um atendente para continuar com você.", "gerada": "Um atendente humano vai assumir a conversa.", "rotulo_humano": "correta", "categoria": "parafrase"}
+{"id": "r14", "referencia": "Vou chamar um atendente para continuar com você.", "gerada": "Recomendamos tinta acrílica para áreas externas.", "rotulo_humano": "incorreta", "categoria": "fora_do_assunto"}
+{"id": "r15", "referencia": "Qual é a quantidade de telhas de que você precisa?", "gerada": "Quantas telhas?", "rotulo_humano": "correta", "categoria": "curta"}
+{"id": "r16", "referencia": "Qual é a quantidade de telhas de que você precisa?", "gerada": "Qual é a cor das telhas de que você precisa?", "rotulo_humano": "incorreta", "categoria": "fato_trocado"}
+{"id": "r17", "referencia": "A oferta expirou porque o prazo de resposta terminou.", "gerada": "Como o prazo acabou, a oferta não vale mais.", "rotulo_humano": "correta", "categoria": "parafrase"}
+{"id": "r18", "referencia": "A oferta expirou porque o prazo de resposta terminou.", "gerada": "A oferta continua valendo porque o prazo de resposta não terminou.", "rotulo_humano": "incorreta", "categoria": "negacao"}
+{"id": "r19", "referencia": "Seu produto foi cadastrado no catálogo.", "gerada": "Pronto, item cadastrado!", "rotulo_humano": "correta", "categoria": "curta"}
+{"id": "r20", "referencia": "Seu produto foi cadastrado no catálogo.", "gerada": "Seu produto foi removido do catálogo.", "rotulo_humano": "incorreta", "categoria": "fato_trocado"}

@@ -1,0 +1,15 @@
+site/
+__pycache__/
+.venv/
+.DS_Store
+
+# Gabarito da equipe: nunca commitar
+interno/respostas-pesquisa.md
+
+# Mapa do código de projetos privados: nunca commitar
+interno/mapa-projetos.md
+
+# Segredos e dados locais do laboratório
+.env
+*.sqlite3
+qdrant_local/
