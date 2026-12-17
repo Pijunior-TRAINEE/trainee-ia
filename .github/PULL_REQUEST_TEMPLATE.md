@@ -1,7 +1,7 @@
 ## Entrega
 
-- **Trilha / módulo:** <!-- ex.: kanban / módulo 03 -->
-- **Pasta da entrega:** `entregas/<seu-nome>/<trilha>/modulo-0X/`
+- **Trilha / módulo:** <!-- ex.: ia / módulo 03 -->
+- **Pasta da entrega:** `entregas/<seu-nome>/ia/radar/`
 
 <!-- Título do PR no padrão `feat(<trilha>-m0X): descrição curta`. -->
 

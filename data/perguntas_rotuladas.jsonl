@@ -1,0 +1,12 @@
+{"id": "p01", "pergunta": "Quem precisa de um painel com indicadores dos núcleos?", "arquivos": ["op-01.html", "op-07.html"], "tipo": "direta"}
+{"id": "p02", "pergunta": "Qual é o prazo para o site da associação de artes?", "arquivos": ["op-02.html"], "tipo": "direta"}
+{"id": "p03", "pergunta": "Até quando posso me inscrever na pesquisa do museu?", "arquivos": ["op-05.html"], "tipo": "direta"}
+{"id": "p04", "pergunta": "Qual é o teto do projeto da loja virtual?", "arquivos": ["op-06.html"], "tipo": "direta"}
+{"id": "p05", "pergunta": "Quem quer organizar livros em um banco de dados?", "arquivos": ["op-10.pdf"], "tipo": "direta"}
+{"id": "p06", "pergunta": "Alguém precisa de ajuda para comparar documentos de compra?", "arquivos": ["op-03.html"], "tipo": "parafrase"}
+{"id": "p07", "pergunta": "Há alguma chamada para responder perguntas de alunos automaticamente?", "arquivos": ["op-04.html"], "tipo": "parafrase"}
+{"id": "p08", "pergunta": "Quem perde tempo procurando editais toda semana?", "arquivos": ["op-11.pdf"], "tipo": "parafrase"}
+{"id": "p09", "pergunta": "Que fundação quer separar reclamações de pedidos de matrícula?", "arquivos": ["op-09.html"], "tipo": "parafrase"}
+{"id": "p10", "pergunta": "Alguma chamada pede um aplicativo de celular para entregas?", "arquivos": [], "tipo": "sem_resposta"}
+{"id": "p11", "pergunta": "Qual é o telefone do Cursinho Popular Farol?", "arquivos": [], "tipo": "sem_resposta"}
+{"id": "p12", "pergunta": "Quanto a Cooperativa Grão Sereno pretende pagar?", "arquivos": [], "tipo": "sem_resposta"}

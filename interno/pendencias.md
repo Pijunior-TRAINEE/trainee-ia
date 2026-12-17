@@ -7,7 +7,9 @@
 - [ ] Como distribuir `interno/mapa-projetos.md` (ignorado pelo Git) a quem tem acesso aos repositórios privados.
 - [ ] Quem paga as chaves de API: chave da equipe com limite de gasto, chave própria ou só Ollama.
 - [ ] Nome do repositório (`trainee-ia`) e URL de publicação no GitHub Pages.
-- [ ] **Carga horária:** os módulos somam 74 horas sugeridas. Opção para o perfil Base: módulos 1, 2, 5 e 7, com diagnóstico e primeira versão em dupla (cerca de 40 horas). Nesse caso, ajustar os pré-requisitos do módulo 7.
+- [ ] **Publicar sem o histórico antigo.** O commit `versao completa inicial` contém `docs/projetos-referencia.md`, que descreve o fluxo de um projeto privado. Enviar esta branch, ou a `main`, publica esse commit. Ver "Como publicar", abaixo.
+- [ ] **Carga horária:** 4 + 7 + 3 + 5 + 1 = 20 horas, ainda estimadas.
+- [ ] **Uma pasta só para o Radar**, com um PR por módulo e branches encadeadas. Confirmar se a correção funciona bem assim.
 
 ## Em todos os módulos
 
@@ -19,12 +21,26 @@
 
 ## O que não foi verificado
 
-- [ ] Chamadas a um modelo real: triagem (módulo 1), extração (módulo 2), agentes (módulo 4) e avaliador (módulo 6).
-- [ ] Se o orçamento de 1.000 tokens do módulo 1 é viável com o modelo escolhido.
+- [ ] Chamadas a um modelo real: classificação (módulo 1), extração (módulo 2) e resposta com fonte (módulo 3). A busca do módulo 3 foi testada: o documento certo aparece entre os três primeiros nas 9 perguntas com resposta.
+- [ ] Os rótulos de `anuncios_rotulados.jsonl` e `perguntas_rotuladas.jsonl`, criados nesta versão.
+
+## Como publicar
+
+1. Publicar a seção "Aprofundamento" da Pi lib. Os módulos apontam para ela.
+2. Criar uma `main` sem o histórico antigo e conferir antes de enviar:
+
+   ```bash
+   git switch --orphan publicacao
+   git checkout docs/reestrutura-trilha -- .
+   git status   # não pode haver projetos-referencia.md, mapa-projetos.md nem respostas-pesquisa.md
+   ```
+
+## O que saiu da trilha
+
+- Projeto Balcão, agentes, memória e avaliador com LLM: o conteúdo conceitual está na Pi lib; os desafios e as bases, só no commit `versao completa inicial` (local).
+- `interno/mapa-projetos.md` (local) ainda cita a numeração antiga dos módulos.
 
 ## Propostas de novas páginas na Pi lib
 
-- [ ] Embeddings e bancos vetoriais (Qdrant).
-- [ ] Testes com pytest, a partir do "Guia de Avaliação de LLMs".
 - [ ] Extração de texto de PDFs e páginas, com limpeza e OCR.
-- [ ] Operação de automações: tempo limite, novas tentativas e idempotência.
+- [ ] Testes com pytest.

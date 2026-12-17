@@ -1,5 +1,5 @@
 site_name: Trainee IA - Pi Júnior
-site_description: Trainee de Inteligência Artificial (automações, RAG, agentes e testes) da diretoria de Projetos da Pi Júnior UFMG
+site_description: Trainee de Inteligência Artificial (automações com LLM, RAG, operação e testes) da diretoria de Projetos da Pi Júnior UFMG
 repo_name: trainee-ia
 repo_url: https://github.com/Pijunior-TRAINEE/trainee-ia.git
 docs_dir: docs
@@ -17,9 +17,6 @@ markdown_extensions:
   - tables
   - toc:
       permalink: true
-  - pymdownx.arithmatex:
-      generic: true
-      smart_dollar: true
   - pymdownx.details
   - pymdownx.tabbed:
       alternate_style: true
@@ -31,24 +28,16 @@ markdown_extensions:
   - pymdownx.tasklist:
       custom_checkbox: true
 
-extra_javascript:
-  - javascripts/mathjax.js
-  - https://unpkg.com/mathjax@3/es5/tex-mml-chtml.js
-
 nav:
   - Início: index.md
-  - "Como escolher a solução": como-escolher.md
-  - "Projetos de referência": projetos-referencia.md
-  - Inteligência Artificial Aplicada a Projetos:
-      - Visão geral: modulos/index.md
-      - "Fundamentos de LLM: Prompts, Contexto e Memória": modulos/modulo-01-fundamentos-llm.md
-      - "Automações com LLM: Coletar, Extrair e Gerar": modulos/modulo-02-automacoes.md
-      - "RAG: Busca e Memória de Longo Prazo": modulos/modulo-03-rag.md
-      - "Agentes: Orquestração, Autonomia e Controle Humano": modulos/modulo-04-agentes.md
-      - "Operação de Automações: Falhas, Custo e Segurança": modulos/modulo-05-operacao.md
-      - "Testes e Avaliação de Sistemas com LLM": modulos/modulo-06-testes.md
-      - "Desafio Final: Do Pedido do Cliente à Solução": modulos/modulo-07-desafio-final.md
-  - "Modelo da nota e avaliação": modelo-nota.md
+  - Radar:
+      - A trilha: modulos/index.md
+      - "Fundamentos de LLM: Prompt, Validação e Medição": modulos/modulo-01-fundamentos-llm.md
+      - "Radar: Coletar, Extrair e Gerar": modulos/modulo-02-automacoes.md
+      - "RAG: Perguntar aos Documentos": modulos/modulo-03-rag.md
+      - "Operar e Testar": modulos/modulo-04-operar-e-testar.md
+      - "Diagnóstico: Do Pedido do Cliente à Solução": modulos/modulo-05-diagnostico.md
+  - Modelo da nota: modelo-nota.md
 
 copyright: >
   Equipe de Projetos — Pi Júnior UFMG

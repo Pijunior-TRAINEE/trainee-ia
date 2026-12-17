@@ -1,15 +1,15 @@
 ---
-titulo: "Automações com LLM: Coletar, Extrair e Gerar"
+titulo: "Radar: Coletar, Extrair e Gerar"
 trilha: "ia"
 nivel: "intermediário"
-tempo_estimado: "8 horas (estimativa inicial; validar após resolução cronometrada pelo autor)"
-pre_requisitos: "Módulo 1; arquivos, funções e listas em Python"
+tempo_estimado: "7 horas (estimativa inicial; validar após resolução cronometrada pelo autor)"
+pre_requisitos: "Módulo 1"
 autor: "Pendente: equipe de conteúdo Pi Júnior"
 revisor: "Pendente: revisão humana da equipe Pi Júnior"
 atualizado_em: "17/12/2026"
 ---
 
-# Automações com LLM: Coletar, Extrair e Gerar
+# Radar: Coletar, Extrair e Gerar
 
 ## Objetivos de aprendizagem
 
@@ -47,7 +47,7 @@ existem no documento e saídas convincentes, mas erradas.
 ### Como se conecta com o resto
 
 - **Vem antes:** prompts e saída estruturada (módulo 1).
-- **Vem depois:** a operação dessa automação sem ninguém olhando (módulo 5) e a avaliação dela (módulo 6).
+- **Vem depois:** perguntar aos documentos coletados (módulo 3), operar e testar o programa (módulo 4).
 
 ### Reconheça em outros projetos
 
@@ -57,8 +57,7 @@ O mesmo desenho muda de roupa conforme o projeto.
 |---|---|
 | Relatório a partir de sites ([PiScout](https://github.com/gabrieldonlopes/piScout)) | Coleta páginas, converte em texto limpo, cruza com o perfil da empresa e gera um relatório. |
 | Leitura de documentos | Extrai o texto do PDF, preenche um formulário fixo, uma pessoa revisa e o sistema gera o documento final. |
-| Assistente de conversa (Helper) | Usa a mesma extração dentro da conversa: uma frase solta vira nome do produto e quantidade. |
-
+| Assistente de conversa (Helper, projeto privado) | Usa a mesma extração dentro da conversa: uma frase solta vira nome do produto e quantidade. |
 
 ### Vocabulário-chave
 
@@ -96,14 +95,13 @@ Três tipos de erro que pedem correções diferentes:
 
 ### Preparação do ambiente
 
-Aqui começa o segundo projeto da trilha, o **Radar**. Na pasta do módulo 2, copie apenas o `llm.py` do módulo 1.
+Continue na mesma pasta do Radar e acrescente as dependências:
 
 ```bash
-uv init --bare --python 3.12
-uv add openai pydantic python-dotenv beautifulsoup4 pymupdf jinja2
+uv add beautifulsoup4 pymupdf jinja2
 ```
 
-Confira, a partir da pasta do módulo, com este programa:
+Confira, a partir da pasta do Radar, com este programa:
 
 ```python
 from pathlib import Path
@@ -127,17 +125,10 @@ print("pdf:", len(texto), "caracteres")
 
 Resultado esperado: a página encolhe para menos da metade, e o PDF mostra algumas centenas de caracteres.
 
-### Material de apoio na Pi lib
-
-!!! info "Um exemplo real de coleta com IA"
-    [Extração iFood e Mitmproxy](https://pijunior-ufmg.github.io/pi-lib/poc/ifood-scraping/) mostra outra prova de conceito
-    da Pi Júnior, com coleta, tratamento e uso de IA.
-
 ### Referências curadas
 
 | Recurso | Tipo | Idioma | Tempo | O que aproveitar |
 |---------|------|--------|-------|------------------|
-| [Pi lib: extração iFood](https://pijunior-ufmg.github.io/pi-lib/poc/ifood-scraping/) | guia interno | pt | 15 min | As etapas do fluxo, mais do que a ferramenta. |
 | [Beautiful Soup](https://www.crummy.com/software/BeautifulSoup/bs4/doc.ptbr/) | documentação oficial | pt | 20 min | Busca por tags e extração de texto. |
 | [PyMuPDF: Text](https://pymupdf.readthedocs.io/en/latest/recipes-text.html) | tutorial oficial | en | 10 min | "How to Extract all Document Text". |
 | [Pydantic: Models](https://pydantic.dev/docs/validation/latest/concepts/models/) | documentação oficial | en | 20 min | "Nested models" e "Error handling". |
@@ -155,18 +146,19 @@ Resultado esperado: a página encolhe para menos da metade, e o PDF mostra algum
 
 ### Contexto
 
-A Órion Júnior, uma empresa fictícia, perde oportunidades de projeto porque ninguém consegue ler todas as chamadas publicadas.
-Na segunda-feira, alguém abre uma por uma, copia os dados para uma planilha e tenta lembrar quais servem.
+Saber a área não basta. Na segunda-feira, alguém da Órion Júnior ainda abre cada chamada, copia prazo e valor para uma planilha
+e tenta lembrar quais servem.
 
 ### Enunciado
 
-Entregue o **Radar**: um programa de terminal que lê a pasta `data/oportunidades/`, extrai os dados de cada chamada, compara com
-`data/perfil_empresa.md` e gera um relatório que permita à equipe decidir, em cinco minutos, quais propostas escrever.
+Faça o **Radar** ler a pasta `data/oportunidades/`, extrair os dados de cada chamada, comparar com `data/perfil_empresa.md` e gerar
+um relatório que permita à equipe decidir, em cinco minutos, quais propostas escrever.
 
 ### Requisitos e restrições
 
 - Os campos de cada chamada são os de `esperado` em `data/oportunidades_rotuladas.jsonl`. O que não consta fica vazio, nunca inventado.
-- Prazo, valor e visita vêm com o **trecho original** que os sustenta, e o código confere se o trecho existe no documento.
+- A `area` usa as mesmas opções do módulo 1. Aproveite as regras que você já mediu.
+- Prazo e valor vêm com o **trecho original** que os sustenta, e o código confere se o trecho existe no documento.
 - Um arquivo com problema não interrompe os outros e aparece no relatório com o motivo.
 - A recomendação separa o que é **regra** (prazo, faixa de valor), calculado em código, do que é **interpretação** (combina com o que fazemos?), feita pelo modelo com justificativa.
 - A data de referência é um parâmetro. Use `2027-03-01` nos testes.
@@ -174,7 +166,7 @@ Entregue o **Radar**: um programa de terminal que lê a pasta `data/oportunidade
 - Uma pessoa consegue corrigir um campo extraído e gerar o relatório de novo **sem** chamar o modelo.
 - Um comando compara a extração com os rótulos e mostra acertos por campo, separando omissão, invenção e troca.
 - Os rótulos servem só para medir: não entram no prompt.
-- **Tempo sugerido:** 8 horas (estimativa provisória).
+- **Tempo sugerido:** 5 h 30.
 
 ### Pistas
 
@@ -192,15 +184,12 @@ Abra uma pista por vez, só quando estiver realmente travado.
 
 ### Critérios de pronto
 
-O desafio está concluído quando:
-
 - [ ] Um comando processa os 12 arquivos e gera o relatório; nenhum some sem explicação.
 - [ ] A tabela de acertos por campo está na entrega, com a análise de cada erro.
 - [ ] A nota explica o que aconteceu com a chamada retificada, a repetida, a digitalizada e a que tenta dar ordens ao modelo.
 - [ ] Uma correção manual aparece no relatório gerado de novo.
 - [ ] O desenho do pipeline, na nota, indica em cada etapa quem trabalha: código, modelo ou pessoa.
 - [ ] O custo em tokens por documento e por execução está registrado.
-- [ ] O trabalho está em uma branch, com commits seguindo a convenção do time (Conventional Commits).
 
 **Para ir além (opcional):** publique as páginas em um servidor local (`python -m http.server`) e colete por HTTP, com identificação do programa e intervalo entre acessos. Só depois pense em um site real.
 
@@ -222,37 +211,28 @@ As duas opções resolvem o mesmo pedido com custo, precisão e manutenção mui
 
 ### Como responder
 
-Escreva de 3 a 6 linhas na sua nota contendo:
-
-1. a resposta, com suas palavras;
-2. as fontes consultadas (com link);
-3. se possível, como você testou a resposta na prática.
+Escreva de 3 a 6 linhas na sua nota: a resposta com suas palavras, as fontes consultadas (com link) e, se possível, como você
+testou a resposta na prática.
 
 ---
 
 ## 5. Entregável documentado
 
-### O que entregar
-
 1. O resultado do desafio, conforme os critérios de pronto.
-2. Uma **nota em Markdown** seguindo o [modelo da nota](../modelo-nota.md), que também traz os critérios de avaliação.
+2. Uma **nota em Markdown**, `docs/nota-m02.md`, seguindo o [modelo da nota](../modelo-nota.md).
 
-**Onde entregar:** no **seu fork** deste repositório, em `entregas/<seu-nome>/ia/modulo-02/`, por meio de um **Pull Request** para a `main`.
+**Onde entregar:** na pasta do Radar, `entregas/<seu-nome>/ia/radar/`, por meio de um **Pull Request** do seu fork para a `main`.
 
 - **Branch:** `feat/ia-m02-<seu-nome>`
 - **Título do PR e dos commits:** `feat(ia-m02): descrição curta`
-- **Nome da nota:** `docs/nota-m02.md`
 
-### Estrutura de arquivos
+O que este módulo acrescenta à pasta:
 
 ```text
-entregas/<seu-nome>/ia/modulo-02/
+entregas/<seu-nome>/ia/radar/
 ├── docs/nota-m02.md
 ├── src/                       # coleta, limpeza, extração, regras, relatório e prompts/
-├── entregaveis/               # relatório gerado e tabela de acertos
-├── pyproject.toml
-├── uv.lock
-└── README.md                  # como reproduzir (uv sync e os comandos)
+└── entregaveis/               # relatório gerado, extrações salvas e tabela de acertos
 ```
 
 ---
