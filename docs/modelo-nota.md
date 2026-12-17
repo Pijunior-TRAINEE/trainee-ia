@@ -1,6 +1,6 @@
-# Modelo da nota e avaliação
+# Modelo da nota
 
-Vale para todos os módulos. Salve como `docs/nota-m0X.md` dentro da pasta da entrega.
+Vale para os módulos 1 a 4. Salve como `docs/nota-m0X.md` na pasta do Radar.
 
 ## Modelo
 
@@ -41,14 +41,9 @@ O que ainda não está claro para mim.
 - **Registre o modelo usado** (nome e provedor) e a data. Sem isso, ninguém consegue comparar resultados.
 - **Nada de segredos:** chaves, senhas e tokens não entram na nota nem no código.
 
-## Como a nota é avaliada
+## Como é o retorno
 
-| Critério | Em desenvolvimento | Adequado | Excelente |
-|----------|--------------------|----------|-----------|
-| **Funciona** | O resultado não atende aos critérios de pronto | Atende aos critérios de pronto | Atende e trata casos especiais |
-| **Entendimento** | Descreve *o que* fez | Explica *por que* fez | Compara alternativas e justifica a escolha |
-| **Pesquisa** | Sem fontes ou fontes fracas | Fontes relevantes citadas | Fontes variadas, comparadas e testadas |
-| **Documentação** | Difícil de reproduzir | Outra pessoa consegue reproduzir | Clara, organizada e com erros e aprendizados |
-| **Autonomia** | Dependeu de ajuda para avançar | Pediu ajuda após tentar e registrar o que tentou | Resolveu sozinho e ajudou outros |
+Não há nota numérica. Quem corrige olha a **completude** da entrega e deixa **comentários** sobre pontos específicos, como uma
+decisão bem justificada ou um erro que passou despercebido.
 
 Um resultado ruim, bem medido e bem explicado vale mais do que um resultado bom sem evidência.

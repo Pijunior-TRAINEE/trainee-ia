@@ -2,7 +2,7 @@
 
 Material didático (MkDocs, tema Material) e repositório de entregas do Programa de Trainee da diretoria de Projetos da **Pi Júnior UFMG**, trilha de **Inteligência Artificial**.
 
-Em sete módulos, o trainee aprende a reconhecer o que cada projeto pede e constrói o **Radar** (uma automação pequena que lê páginas e PDFs), o **Balcão** (um assistente de conversa com vários agentes) e, no desafio final, uma solução própria a partir do pedido de um cliente fictício.
+Em cinco módulos (cerca de 20 horas), o trainee constrói o **Radar**: um programa que lê chamadas de projeto em páginas e PDFs, extrai os dados, responde a perguntas e ajuda a decidir quais propostas escrever. No fim, escreve o diagnóstico do pedido de um cliente fictício.
 
 Acesse o conteúdo formatado online: **[trainee-ia](https://pijunior-trainee.github.io/trainee-ia/).**
 
@@ -16,7 +16,7 @@ Você **não** deve alterar os arquivos dentro de `docs/` (material didático). 
 
 | Item | Padrão |
 |---|---|
-| Pasta | `entregas/<seu-nome>/ia/modulo-0X/` |
+| Pasta | `entregas/<seu-nome>/ia/radar/`, a mesma em todos os módulos |
 | Nota | `docs/nota-m0X.md` |
 | Branch | `feat/ia-m0X-<seu-nome>` |
 | Commit e título do PR | `feat(ia-m0X): descrição curta` |
@@ -35,15 +35,16 @@ Você **não** deve alterar os arquivos dentro de `docs/` (material didático). 
    git switch -c feat/ia-m01-<seu-nome>
    ```
 
-3. **Crie a estrutura da sua entrega** dentro de `entregas/<seu-nome>/ia/modulo-0X/`:
+3. **Crie o projeto** em `entregas/<seu-nome>/ia/radar/`. Ele cresce a cada módulo:
 
    ```text
-   entregas/<seu-nome>/ia/modulo-0X/
-   ├── docs/nota-m0X.md          # Nota em Markdown com reflexão e resposta de pesquisa
-   ├── src/                      # Código ou notebooks (só se o desafio tiver código)
-   ├── entregaveis/              # Artefatos, diagnósticos, prints ou exports
-   ├── pyproject.toml            # Dependências com uv (só se houver código Python)
-   └── README.md                 # Como reproduzir a entrega
+   entregas/<seu-nome>/ia/radar/
+   ├── docs/                     # Uma nota por módulo: nota-m01.md, nota-m02.md...
+   ├── src/                      # Código do Radar
+   ├── tests/                    # A partir do módulo 4
+   ├── entregaveis/              # Relatórios e tabelas de medição
+   ├── pyproject.toml            # Dependências com uv
+   └── README.md                 # Como rodar
    ```
 
 4. **Commit e Push** seguindo Conventional Commits:
@@ -55,24 +56,23 @@ Você **não** deve alterar os arquivos dentro de `docs/` (material didático). 
    ```
 
 5. **Abra um Pull Request** da sua branch para a `main` do repositório oficial da Pi Júnior, preenchendo o template de PR.
+6. **No módulo seguinte, crie a nova branch a partir da anterior**, para continuar de onde parou:
+
+   ```bash
+   git switch feat/ia-m01-<seu-nome>
+   git switch -c feat/ia-m02-<seu-nome>
+   ```
 
 > O entregável é **criado por você**: não há arquivo pronto para baixar.
 > **Nunca crie uma pasta `.git` dentro da sua entrega** (gera um submódulo quebrado no PR). Se o desafio pedir um
 > histórico Git, registre-o na nota (saída de `git log --graph --oneline --all`) ou publique o repositório à parte e
 > coloque o link na nota.
 
-> Cada módulo indica qual código dos anteriores copiar para a nova pasta.
 > O `.env` com a sua chave **nunca** entra no Git.
 
-### Como a nota é avaliada
+### Como é o retorno
 
-| Critério | Em desenvolvimento | Adequado | Excelente |
-|---|---|---|---|
-| **Funciona** | Não atende aos critérios de pronto | Atende aos critérios de pronto | Atende e trata casos especiais |
-| **Entendimento** | Descreve *o que* fez | Explica *por que* fez | Compara alternativas e justifica |
-| **Pesquisa** | Sem fontes ou fontes fracas | Fontes relevantes citadas | Fontes variadas, comparadas e testadas |
-| **Documentação** | Difícil de reproduzir | Outra pessoa consegue reproduzir | Clara, com erros e aprendizados |
-| **Autonomia** | Dependeu de ajuda para avançar | Pediu ajuda após tentar e registrar | Resolveu sozinho e ajudou outros |
+Não há nota numérica. Quem corrige olha a **completude** da entrega e deixa **comentários** sobre pontos específicos.
 
 ### Rodar a documentação localmente (com uv)
 
@@ -89,7 +89,7 @@ uv run mkdocs build --strict
 
 ### Material de apoio
 
-O conteúdo de base (Git, GitHub, Python, lógica, `uv`, Docker, MkDocs…) fica na [**Pi lib**](https://pijunior-ufmg.github.io/pi-lib/). Cada módulo indica o que ler em "Material de apoio na Pi lib".
+O conteúdo de base (Git, GitHub, Python, lógica, `uv`, Docker, MkDocs…) e os guias de [aprofundamento](https://pijunior-ufmg.github.io/pi-lib/aprofundamento/) (agentes, memória, avaliação…) ficam na [**Pi lib**](https://pijunior-ufmg.github.io/pi-lib/). Cada módulo indica o que ler em "Material de apoio na Pi lib".
 
 ---
 
@@ -100,10 +100,8 @@ O conteúdo de base (Git, GitHub, Python, lógica, `uv`, Docker, MkDocs…) fica
 ├── .github/                  # Workflows de CI/Pages e template de Pull Request (entregas)
 ├── docs/                     # Material didático publicado no GitHub Pages (não alterar nas entregas)
 │   ├── index.md              # Visão geral, preparação do ambiente e como entregar
-│   ├── como-escolher.md      # Guia para decidir qual solução um projeto pede
-│   ├── projetos-referencia.md # Três projetos da Pi Júnior comparados
-│   ├── modelo-nota.md        # Modelo da nota e critérios de avaliação
-│   └── modulos/              # Visão geral e módulos 1 a 7
+│   ├── modelo-nota.md        # Modelo da nota e como é o retorno
+│   └── modulos/              # Visão geral e módulos 1 a 5
 ├── data/                     # Bases fictícias e rotuladas dos desafios (não alterar nas entregas)
 ├── entregas/                 # Exclusivo para as entregas dos trainees via Fork + PR
 ├── interno/                  # Material da equipe (não publicado no site)
