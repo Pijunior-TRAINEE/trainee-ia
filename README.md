@@ -127,3 +127,5 @@ O conteúdo de base (Git, GitHub, Python, lógica, `uv`, Docker, MkDocs…) fica
 2. Preencha o frontmatter e as seções obrigatórias.
 3. Adicione o módulo ao `nav` do `mkdocs.yml` e rode `uv run mkdocs build --strict`.
 4. Abra o PR de autoria usando `interno/checklist-modulo.md`.
+
+*revisao
