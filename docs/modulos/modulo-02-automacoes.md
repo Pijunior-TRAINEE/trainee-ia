@@ -56,7 +56,8 @@ O mesmo desenho muda de roupa conforme o projeto.
 | Projeto | Como o conceito aparece |
 |---|---|
 | Relatório a partir de sites ([PiScout](https://github.com/gabrieldonlopes/piScout)) | Coleta páginas, converte em texto limpo, cruza com o perfil da empresa e gera um relatório. |
-| Leitura de documentos | Extrai o texto do PDF, preenche um formulário fixo, uma pessoa revisa e o sistema gera o documento final. |
+| Leitura de documentos ([Pi-Editais](https://pijunior-ufmg.github.io/pi-lib/poc/pieditais/)) | Extrai o texto do PDF, preenche um formulário fixo, uma pessoa revisa e o sistema gera o documento final. |
+| Classificação em lote ([Pi-Delivery](https://pijunior-ufmg.github.io/pi-lib/poc/pidelivery/)) | Coleta cardápios, descarta o óbvio com regras e só manda ao modelo o que sobrou, um prato por chamada. |
 | Assistente de conversa (Helper, projeto privado) | Usa a mesma extração dentro da conversa: uma frase solta vira nome do produto e quantidade. |
 
 ### Vocabulário-chave
@@ -133,6 +134,8 @@ Resultado esperado: a página encolhe para menos da metade, e o PDF mostra algum
 | [PyMuPDF: Text](https://pymupdf.readthedocs.io/en/latest/recipes-text.html) | tutorial oficial | en | 10 min | "How to Extract all Document Text". |
 | [Pydantic: Models](https://pydantic.dev/docs/validation/latest/concepts/models/) | documentação oficial | en | 20 min | "Nested models" e "Error handling". |
 | [Introdução ao robots.txt](https://developers.google.com/search/docs/crawling-indexing/robots/intro?hl=pt-br) | documentação oficial | pt | 10 min | Para que serve e quais são as limitações. |
+| [Pi-Editais: Tratamento com IA](https://pijunior-ufmg.github.io/pi-lib/poc/pieditais/tratamento-com-ia/) | projeto da Pi Júnior | pt | 20 min | O esquema com campos opcionais, os dois prompts e "O prompt de sistema e o esquema falam línguas diferentes". |
+| [Pi-Editais: Extração de texto do PDF](https://pijunior-ufmg.github.io/pi-lib/poc/pieditais/extracao-de-pdf/) | projeto da Pi Júnior | pt | 10 min | Problemas 1 e 2: PDF digitalizado e documento maior que a janela. |
 
 ### Estou pronto para o desafio?
 

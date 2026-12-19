@@ -127,6 +127,8 @@ função real; no teste, uma falsa.
 | Recurso | Tipo | Idioma | Tempo | O que aproveitar |
 |---------|------|--------|-------|------------------|
 | [Pi lib: Operação de automações](https://pijunior-ufmg.github.io/pi-lib/aprofundamento/ia/operacao-de-automacoes/) | guia interno | pt | 15 min | "Cinco perguntas sobre cada etapa" e "Tempo limite e nova tentativa". |
+| [Pi-Delivery: Tratamento com IA](https://pijunior-ufmg.github.io/pi-lib/poc/pidelivery/tratamento-com-ia/#5-robustez) | projeto da Pi Júnior | pt | 15 min | Seção 5: checkpoint, retomada sem pagar duas vezes e custo medido por item. |
+| [Pi-Importadora: Problemas comuns](https://pijunior-ufmg.github.io/pi-lib/poc/piimportadora/tratamento-com-ia/#6-problemas-comuns) | projeto da Pi Júnior | pt | 10 min | Problema 1: três defeitos pequenos que, somados, confirmam compras sozinhos. Que teste teria pegado cada um? |
 | [pytest: Get Started](https://docs.pytest.org/en/stable/getting-started.html) | documentação oficial | en | 15 min | A página toda, se for o seu primeiro contato. |
 | [pytest: parametrize](https://docs.pytest.org/en/stable/how-to/parametrize.html) | documentação oficial | en | 10 min | Para testar vários casos com uma função. |
 | [Logging em Python](https://docs.python.org/pt-br/3/howto/logging.html) | tutorial oficial | pt | 15 min | "Tutorial Básico de Logging". |

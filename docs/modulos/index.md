@@ -35,3 +35,13 @@ Estes temas ficam na Pi lib, para quando um projeto pedir. Não são necessário
 - [Agentes e orquestração](https://pijunior-ufmg.github.io/pi-lib/aprofundamento/ia/agentes/)
 - [Avaliação de sistemas com LLM](https://pijunior-ufmg.github.io/pi-lib/aprofundamento/ia/avaliacao-de-sistemas-com-llm/)
 - [Operação de automações](https://pijunior-ufmg.github.io/pi-lib/aprofundamento/ia/operacao-de-automacoes/)
+
+### Projetos conceito
+
+Três projetos da Pi Júnior usam o que o Radar ensina, com prompts na íntegra e os erros encontrados no código:
+
+| Projeto | O que mostra | Módulos |
+|---|---|---|
+| [Pi-Editais](https://pijunior-ufmg.github.io/pi-lib/poc/pieditais/) | PDF → campos validados → revisão humana → relatório | 2 |
+| [Pi-Delivery](https://pijunior-ufmg.github.io/pi-lib/poc/pidelivery/tratamento-com-ia/) | Classificação de milhares de itens em lote, com checkpoint e custo medido | 2 e 4 |
+| [Pi-Importadora](https://pijunior-ufmg.github.io/pi-lib/poc/piimportadora/tratamento-com-ia/) | Vários agentes pequenos, cada um com um prompt, sob uma máquina de estados | 1 e 4 |
