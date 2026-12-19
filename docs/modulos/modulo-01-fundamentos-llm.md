@@ -84,6 +84,7 @@ Resultado esperado: um objeto JSON com a chave `ok`.
 | Recurso | Tipo | Idioma | Tempo | O que aproveitar |
 |---------|------|--------|-------|------------------|
 | [Pi lib: contexto, skills e agentes](https://pijunior-ufmg.github.io/pi-lib/tools/agentes-skills-llm/) | guia interno | pt | 15 min | Seção 2, sobre organizar o contexto. |
+| [Pi-Importadora: Tratamento com IA](https://pijunior-ufmg.github.io/pi-lib/poc/piimportadora/tratamento-com-ia/#41-classificacao-de-intencao) | projeto da Pi Júnior | pt | 15 min | A tabela de temperaturas por tarefa, a seção 4.1 (um classificador real) e o problema 1, sobre valor seguro. |
 | [Configurações de LLM](https://www.promptingguide.ai/pt/introduction/settings) | tutorial | pt | 10 min | A explicação de temperatura. |
 | [JSON Output](https://api-docs.deepseek.com/guides/json_mode/) | documentação oficial | en | 10 min | Os avisos sobre `max_tokens` e respostas vazias. |
 | [Tokenizer](https://platform.openai.com/tokenizer) | ferramenta prática | en | 5 min | Cole a mesma frase em português e em inglês e compare. |
