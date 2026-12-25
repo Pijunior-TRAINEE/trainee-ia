@@ -131,7 +131,7 @@ entregas/<seu-nome>/ia/radar/
 - **Branch:** `feat/ia-m0X-<seu-nome>`. Crie a de cada módulo **a partir da anterior**, para continuar de onde parou.
 - **Commits e título do PR:** `feat(ia-m0X): descrição curta`
 - **Nunca edite** os arquivos de `docs/` nem de `data/`, e nunca crie `.git` dentro da entrega.
-- A nota segue o [modelo da nota](modelo-nota.md). O passo a passo de Fork e Pull Request está no `README.md` do repositório.
+- A nota segue o [modelo da nota](modelo-nota.md). O passo a passo de fork e Pull Request está em [como entregar](https://pijunior-ufmg.github.io/pi-lib/tools/como-entregar/), na Pi lib.
 
 !!! tip "Usar IA para fazer o trainee de IA"
     Pode, desde que você consiga explicar cada linha que entregar. Registre na nota o que pediu e o que precisou corrigir.
